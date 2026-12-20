@@ -1,0 +1,39 @@
+[
+  {
+    "id": "c2a3877b-1584-4eba-86f2-af1a8c4aab81",
+    "title": "Prepare Web Technologies assignment",
+    "description": "Implement the Tasks API",
+    "status": "in-progress",
+    "createdAt": "2026-12-19T17:06:03.249Z",
+    "updatedAt": "2026-12-19T17:06:03.249Z"
+  },
+  {
+    "id": "36e84789-e04e-4de2-a9ae-0c0d3dab327d",
+    "title": "Review Node.js modules",
+    "status": "todo",
+    "createdAt": "2026-12-19T17:06:03.249Z",
+    "updatedAt": "2026-12-19T17:06:03.249Z"
+  },
+  {
+    "id": "27d52d70-d95f-429f-9a71-91a2911ca051",
+    "title": "Install Postman",
+    "status": "done",
+    "createdAt": "2026-12-19T17:06:03.249Z",
+    "updatedAt": "2026-12-19T17:06:03.249Z"
+  },
+  {
+    "id": "1b8420ee-7d02-4e52-8b26-80efa526ea4c",
+    "title": "Practice API testing",
+    "description": "Test CRUD and error responses",
+    "status": "todo",
+    "createdAt": "2026-12-19T17:06:03.249Z",
+    "updatedAt": "2026-12-19T17:06:03.249Z"
+  },
+  {
+    "id": "d2dfd989-5509-4395-b24d-3385f47f1806",
+    "title": "Create project structure",
+    "status": "done",
+    "createdAt": "2026-12-19T17:06:03.249Z",
+    "updatedAt": "2026-12-19T17:06:03.249Z"
+  }
+]
