@@ -33,7 +33,7 @@ Replace `<id>` with an ID returned by the list or create endpoint.
 | --- | --- | --- | --- |
 | GET | / | API info | `curl http://localhost:3000/` |
 | GET | /api/tasks | List tasks | `curl http://localhost:3000/api/tasks` |
-| GET | /api/tasks/:id | Get one task | `curl http://localhost:3000/api/tasks/<id>` (quote URL after replacing ID) |
+| GET | /api/tasks/:id | Get one task | `curl 'http://localhost:3000/api/tasks/<id>'` |
 | POST | /api/tasks | Create | `curl -X POST http://localhost:3000/api/tasks -H 'Content-Type: application/json' -d '{"title":"Study Node.js","status":"todo"}'` |
 | PUT | /api/tasks/:id | Full replacement | `curl -X PUT 'http://localhost:3000/api/tasks/<id>' -H 'Content-Type: application/json' -d '{"title":"Study HTTP","status":"in-progress"}'` |
 | PATCH | /api/tasks/:id | Partial update | `curl -X PATCH 'http://localhost:3000/api/tasks/<id>' -H 'Content-Type: application/json' -d '{"status":"done"}'` |
