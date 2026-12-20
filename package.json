@@ -1,0 +1,14 @@
+{
+  "name": "assignment1-ainadinov",
+  "version": "1.0.0",
+  "description": "Variant 0: Tasks REST API using native Node.js",
+  "private": true,
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {}
+}
